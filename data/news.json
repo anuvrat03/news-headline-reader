@@ -1,76 +1,94 @@
 {
-  "updated": "2026-12-18 05:43:20.945515",
+  "updated": "2026-12-19 05:33:45.883221",
   "headlines": [
     {
-      "title": "Five women made to do sit-ups for collecting wood in MP; CM orders probe",
-      "link": "https://www.thehindu.com/news/national/madhya-pradesh/five-women-made-to-do-sit-ups-for-collecting-wood-in-mp-cm-orders-probe/article71829945.ece",
+      "title": "West Bengal mine explosion LIVE: 34 of 42 bodies recovered; rescue teams reach areas where more workers likely trapped",
+      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
       "source": "The Hindu",
       "group": "national_english"
     },
     {
-      "title": "Tribal panel flags slow progress, lack of electricity in over 800 Eklavya schools in Meghalaya",
-      "link": "https://www.thehindu.com/news/national/meghalaya/tribal-panel-flags-slow-progress-lack-of-electricity-in-over-800-eklavya-schools-in-meghalaya/article71829877.ece",
+      "title": "CLAT 2027 candidates demand re-test after allegations of answer key errors",
+      "link": "https://www.thehindu.com/news/national/clat-2027-candidates-demand-re-test-after-allegations-of-answer-key-errors/article71832574.ece",
       "source": "The Hindu",
       "group": "national_english"
     },
     {
-      "title": "Messi visit row: Ex-Keralam Sports Minister Abdurahiman\u00a0calls ED search \u2018wedding gift for daughter\u2019 from CM Satheesan",
-      "link": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ex-keralam-sports-minister-abdurahimancalls-ed-search-wedding-gift-for-daughter-from-cm-satheesan/article71829928.ece",
+      "title": "Manusmriti burning: Programme to mark 99th year of historic event in Kalaburagi on December 25",
+      "link": "https://www.thehindu.com/news/national/karnataka/programme-to-mark-99th-year-of-manusmriti-burning-in-kalaburagi-on-december-25/article71831437.ece",
       "source": "The Hindu",
       "group": "national_english"
     },
     {
-      "title": "Government to explore options to make public spaces in Kozhikode disabled-friendly",
-      "link": "https://www.thehindu.com/news/national/kerala/government-to-explore-options-to-make-public-spaces-in-kozhikode-disabled-friendly/article71818317.ece",
+      "title": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
+      "link": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece",
       "source": "The Hindu",
       "group": "national_english"
     },
     {
-      "title": "Bengal mine tragedy: PM holds meet as toll hits 42; unlisted miners deepen crisis",
-      "link": "https://timesofindia.indiatimes.com/india/bengal-mine-disaster-unlisted-miners-secondary-blast-fears-delays-in-dna-testing-top-developments/articleshow/136837775.cms",
+      "title": "Alice Huang in Shanghai, rebuilding business empire; barred from leaving China: Report",
+      "link": "https://timesofindia.indiatimes.com/world/us/alice-huang-resurfaces-in-shanghai-trying-to-rebuild-business-empire-barred-from-leaving-china-report/articleshow/136866982.cms",
       "source": "Times of India",
       "group": "national_english"
     },
     {
-      "title": "\u2018Small surprise\u2019: Bishnoi gang claims firing at singer Guru Randhawa\u2019s Punjab home",
-      "link": "https://timesofindia.indiatimes.com/india/small-surprise-bishnoi-gang-claims-firing-at-singer-guru-randhawas-punjab-home-threatens-next-target/articleshow/136840165.cms",
+      "title": "\u2018He had PM ambitions\u2019: Congress on why Sharad Pawar 'quit' the party in 1999",
+      "link": "https://timesofindia.indiatimes.com/india/he-had-pm-ambitions-congress-on-why-sharad-pawar-quit-the-party-in-1999/articleshow/136869060.cms",
       "source": "Times of India",
       "group": "national_english"
     },
     {
-      "title": "Onion ring: 100kg cocaine found hidden in fake vegetables in Spain",
-      "link": "https://timesofindia.indiatimes.com/world/europe/onion-ring-100kg-cocaine-found-hidden-in-fake-vegetables-in-spain/articleshow/136839998.cms",
+      "title": "Rohit Sharma on the brink of history: Record no Indian has ever achieved",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/history-beckons-rohit-sharma-eyes-record-no-indian-has-ever-achieved/articleshow/136869153.cms",
       "source": "Times of India",
       "group": "national_english"
     },
     {
-      "title": "'Pheku Super League': Rajasthan Royals' brutal PSL jibe sets social media buzzing",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/pheku-super-league-rajasthan-royals-brutal-psl-jibe-sets-social-media-buzzing/articleshow/136838963.cms",
+      "title": "Gurgaon man slams 9-year-old girl's head on road during walk with mother; she dies",
+      "link": "https://timesofindia.indiatimes.com/city/gurgaon/stranger-smashes-9-year-old-girls-head-on-road-in-gurgaon-kills-her-accused-suffering-from-mental-health-issues-say-police/articleshow/136861283.cms",
       "source": "Times of India",
       "group": "national_english"
     },
     {
-      "title": "Microsoft 365 hit by outage, users struggle to access multiple apps - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS3NXU3o2b3FwUXlGQU5JZVN5SG5zNDF3WTNCQ3dTQlJXTlVJdjVqdk5QWnZsZ1VqUHE5SnhEM2F3X19sQ2ZFbzI0VjdkZVNHS0FfYjBkSUI5bTQxS0ZWOXFpeUxRQnIwMDYyUHFUbS16SVJkY3FUdGZSSUZRWXMwS0dNUkxwaGV0azM2V2g3LUZkQjQxQVBMczZUTjlQR2Y5MDJCbEYzOTZ5QXBBOFQyU0w1a25HeFFZMjkw0gHCAUFVX3lxTE0wMkZ2Vkhud2o4QndVX3VuY3d3ZkZvTzhrYXBfR0YzYXNZbzBtOHZqLXU1M0RIQWM4cDFJRno2LXYweHpZS1N0enlSUEZ6VVZ4TDFuSVhJNE55QUFLcWNWQ3R5NG42WTA2czNLWHk1XzMwYmlhR2piTGI4amFpMjNfWWVwREVVc0pvSGk5ZmI4REFLNUpQUDZVSHhvLUxaaUF5MDFnaF9MMGJQR0R1MkxYaEpVUS1zZ3BjNmY0WkpKWVF3?oc=5",
+      "title": "Amit Shah meets NCP (SP) chief Sharad Pawar amid strain in Opposition ranks - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmFhUUJJTXNKd3QwOHRLeHZtV3d4NUZSOVJQTjE1SGtXY253VWhQMlBkRFBUU0laYThDQ1hmQ0ZyNmtqVHROeTFjQVFucnNWa0NFVHg0YTRCWnFKUUFVZnRBcUtIXzQ0cEt2Ymt0R29kOTZnWmRkdTl6ZDZDZkphaHIzZUdkeTFBYTBiUUJQUnIzTklza1V4eHdDVDE5M2duMmI1SGJSUExDdDZ2aXFSYWZlZ0NHSHR2Z1hCUtIBwwFBVV95cUxORFV5d0drMUJ1dm5wMzItamd6UnE0RFpyX2tCYVpxUkpodm5DQTJoMjh0WXJBck9tLUl6eVlEZkZKaUFWWlQ0ZVlHOTlNTU9GRkNqd0F6Rm1xN19pNk1JMlpTYXpWdkt5bFBBckRGRTNjQUJpSnJPdVBFbXRkSDlHaTZXTnc5ZThDTDN5d2VjT21HVDQwOS1xVlhHMGJNVHB4ejlFMTZPUm1iT0VRR1IwOHJHZ1VaU0NZV29Eb3dMZFUxYm8?oc=5",
       "source": "Indian Express",
       "group": "national_english"
     },
     {
-      "title": "Delimitation tangle: Why 50% increase in House seats may run into maths hurdles - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSlpiMFRIWVoxRjk4NFB1RmwxdVcycktGTGc1TTFLdFRKN0FveWN4R3FiQnI3ZXhKdVRUenM4U0JrUDJQd2RBTkRFRkJDTUxjUy1FaXFXdnZjRGY2aXg2WFduUXA2eVRxWE1rblNUQXY0S0l2eTU1cTVWbnlqNUZ4RElnV0NRM3RHcUViWEtXRHpHRGliUjQ1cWtFY3NfY0NONjIweXh6d0pEcEl0bXlySkk5NzFBd1ItQklkZ3FrejZjdWRlUEo4M194X2NWMG1KTjU4aDJpc3N6NDd0MXFJ0gHmAUFVX3lxTE56NUJDLVY0UGxPU1FqSU9Pc2gxR0hlTWExWWhRaUgzUGJ5YjlzWEVZTXp6ZzFUdndjYXhBVzFPT1I0bUhERnJtUWphb0l5UUFvOGd5MjNmaFZ4eHV2dUtqbnBONGNIM2NaLVZjbFUxZUdrUEh4WU5ibWl3U19KcWNxRzV1ZlhNTjhzZkw5dlJKdXozd0tnRnM5V3RLUnkwMHRaNE9rT1JkYWRuVXBoS0hsemVnUS1uS251RGF3b2Y0T0NhYkkzbl93RTZuRndFU0hnazlTbmZkUnFweUN4RnJjMW5sRWxR?oc=5",
+      "title": "Nagarjuna was \u2018deeply hurt\u2019 after son Naga Chaitanya\u2019s divorce from Samantha: \u2018She was like a daughter\u2019 - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUjhyTm91WmdaeXg5QWpFbl91ZXRPWnpyOVVyeGVueHJaWDhZUUR1UGhZdXBiWWtJaXFMaWI1MzF6YmRSd2Y0NGZjTk1kbW9DSmZyby1RVWpwVm5UNlVMaVViNmpTYkU1U202Nk53YkxNRUY5NUtBd3psbHpBTlR5LXpMcUZHTThoS2ZmVEpDNmZ4RkpKd195ODJYazVwZkw5bFZmQjNocEdnYUFDRFh4Mjd0Vm15WWo3aEFLY2VmTklaUUg0SVJ1NDlTbFZSbjZwY2swVDZhcGpRTmxxVlVrVmNB0gHoAUFVX3lxTE9weDVZUXVuY0J3bUFpUzFqSldOVEstSjA2OWJCeUxoWlVreFVFdU1xWjdQQnNfQ3ZsUDdzRXZUMi1rZUxWV3hjenZFcm9fNUFjUWtKdUZhb19zZkw4MTRZeGY1eE84Yk1UWWp6cVI4MGw4X1lXM2FzdnlVaXo1VE50dnp1M0FRQ29YdWEzaGJNUDU3dE5iX1JHRVB0d21CNGdzMmdrVDV5Sm9Ya1lHRGptaV95eEVzZzVqTTFiemJZUzF1eFd0T0ZzYVJoMkFVRFFoMU5jaHRBS2pMTEF3WFpmcDNhNU9yTHY?oc=5",
       "source": "Indian Express",
       "group": "national_english"
     },
     {
-      "title": "29-year-old IT healthcare consultant loses 10 kg through lifestyle changes: \u2018It wasn\u2019t always easy\u2019 - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRTJld0Fra1JSNkxYRTY5ZVlHRGhJSE90UzJxN1FYRDF1Z0Nvbk1GMk5hYWVFTzA1cWhNTWRvcHdyZnQ3Z2pKckt4aTJJcEVrRlNOX3hnSkZrNHZ0WWNwajFyWkZoZXlBMFgzODF6NzBidlNVWEJ1RlJleGhxQ3VESm13TEkxd0V0WmdRaXhfcmpwUWY5VG1LNFFjTThycHprMW1oZkpLbW1tek44d3EyMTJqN1pZT0pha20yNmZKdU03dlBNaEV0S9IBzwFBVV95cUxNdFBfSHdsNXBuVTNYS244RjNHV0ZzNVBOZURNVFFPYUxseHpzemhPVzVLN1dmZGJCd0RRR2UwRmFFTmNtVWdlYUtveFctR3c1clhhXzJhdldwUXlDc2lrTDBLYzRxQy1TQzhMdTFkZlFFcHJST09ycGstc01XVERLUE5nenNHem14UTROM3B4akJoOEJJdk1naFFfTnctdEpHdVF5QVg5Rmhza2FYWHZNMnlHa0YtU0hqVzFRZWczOGcwazZkTXRwSnZaWm1OMnc?oc=5",
+      "title": "\u2018Meta will pay a price with us\u2019: Rahul Gandhi\u2019s big attack on social media giant - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUG1Wb1hJd2xYdkNrQjV6U0tSWERSdTUzWFJ3MjNMaERWamc4ZVlHRFR2NVFtR0Q5ck5QVlNkQXlQUkxLbmZacDdBRzhMcHBldmxHS2ZkMzA3bDdaVUR3TndXTFNtZkNNWmhaSzhiVFVVc1RtVFRkY2tKdWhCa1lvYkJxTktUXzJvTTh0RW00RkhkWHpSbkJhbU9TRV93R1ltc3RKZlMyMTNRX3RobXU3bGZONmFRbU93N1hIcVNHTTBGb19FeHfSAcwBQVVfeXFMT2QzWHdMaEk2THlwb2lobGVCbTZhVTF2YlFxQVQwX192YmZZN2U2Vl9KaFNhQWlxNFctdHdSRFlFWEJvU25NZ3FyVDAwbUI5aG95eWVCdTU3ZGdhSXUtTlM4ZXYycVE3VjhyX3hBcmlQTHhocDItTldISk9DWThuMkVaZGFKa0g3VUNjRzZrMzRfNWNaRlE5NVFXQ0hMQ1Q1Q3lWakU2RU9pNmpaOTVSeHptaEhXUUtpalNDd2ljaGF5S0VpS0tzdDFMekkw?oc=5",
       "source": "Indian Express",
       "group": "national_english"
     },
     {
-      "title": "Indian Railways to manufacture new bullet train of 350 kmph speed - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc19YbVlvdVl4a1J5SkhMTEdsbmtEenBkM3hscGJmcFpZMDVjalRlWlc4US1ZbjJRVjF4cERZTkpQbEFrMjExdlFXRUQ4bW9CczBLdk94dkhMb1JYMlBEUzE2a2ctT1ZrQU9DR3NLbnpMNi1mTTQtVHAxUlVuZ21rMnR6Z05LNGJNYmtKY1UxQW9MZzVkeGpNTGM3cnVXZzladXVkbEJGejZ2LUF6SkpINWpNR3FIOEZVcnpMTGxHM080Z9IByAFBVV95cUxQczFhT3lmaWpLTEk3dTRVWW4xZ24yV3lkdTVGa3hiaDBETW9LYTJDNzJUMW9SYml2czZyZkVOVEVJRi1RRHhRM2oyU2FfUEFubnpzWS1acXY5Z29YZExGbVJ0NEQ4akR0MUxhWmFSN0U0U3l2RHd6RkF6QUhjTnNwSnc2VHNOMmNxLS05RTA5d05UekVBTEd2MU15czVVTVFmWmk5QUs2bDdJMUpaOTluV0xXeXpVWm5EQV95bXNaanRnTmVaZjFUbg?oc=5",
+      "title": "The Indian Express - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fQ1Jsakp0X25Fc3ZsemhZcGZwbElCWTRuYXRRdHlRRGw2ZjlOMnM4VVJRVFRuaVRXX0k0RkhwQ3gydUNCLTB1UW1QVk9zVW8xWC10X1F5QmVEZ3VYNXNv?oc=5",
       "source": "Indian Express",
+      "group": "national_english"
+    },
+    {
+      "title": "Lalit Modi Says He May Be UK Citizen Now But His Heart Belongs to India - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHp5VUp0YnRqMXhueXUwT1BoMFIyQ2xhRk1jZHhCRUpVc2xwRV9haE5jb0NDOEdqTF9sN1RvUkoyaEJFc1pKdDhIT1FIS1MzY2ZZNVF4WmVHX0dGLUU5cDE3YXgzcGJ6MllOSlBhWmdHcXZ5R2ZLUkpONElDLWlTMEVGRFVGUGw5ZTVSbmk4WHNZYUVZMVJIaFFXMVh3N2tUcVRBTUZHdTZRSmxzRk5nOUNSUEhpalQwdU1wMUZlOGNTMUxpY0xxcHFaWHBwNEnSAdQBQVVfeXFMTWZvc2JHZVNKZ3dtN2NyaGdLZWRqLUtobF93a2RxY09pMFZaYmtXTFZMUjRfa3JmUEtSazNzcmRLdEhSM3hKTHBEYk9BNW5DS18yU3FCR21BZHU0OVNodHg2MlNMYzk5WUNvMG5EWERlLUFBNVo3bDg5ZTk5QTJkam1rMkQ3YzNtRTRlcGhoZWNELVF3UjJSb2FfdFA1cjZmQWhOdDFGQk81ZXVEd2w3RGxORFZSUUhac0drWUMycDdySjF5S3dXaVdtRjFZeEREU0pYd0Q?oc=5",
+      "source": "Deccan Chronicle",
+      "group": "national_english"
+    },
+    {
+      "title": "Tirumala Darshan Takes 12 Hours; Waiting Line Extends to Silathoranam - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOURWOUNUb3hrbW9vOHZEZW5ZN0NwdThJWERtd2w5Tm5SUzBROTJ3bHZfOHpBRDZ4X2hlQThDcE1icEVCcTQ0MmY2UEptckVIb2pUS2pHRExCY1k0V01RajdkekhYVnQ1TTFNNEZ4ZE5BWHFzSThmajlWZDUzMm1JZEdKWTlKYml2R2lyWDY2c1J3SklIczljOGpHMVRPQTF1UzZfTHRGd09PTnkyTHVna1o2bVdXejdfMnFJSlVjN2pBNlo0MGlSUHVtclQ2NWFxc19RZVV30gHbAUFVX3lxTFBjUHFCOWlkQ0xhY3JXSS1HTTlBMFpDd2taR1JGalRITmRQYU1KOFR1N1JQUWczUlBjS0JhN2pnUWk2aFZKNGxKeW84TVM1d1VrNGJWVTVES0RrWGZGN2tvMnFPVFpuNlp0M0l3UnJOWlFja0NJd19CU2M3bDc0QlNNS1NXV194S3gtc0FoQlR3dS1jNzFvT3owbVV4Yk02TUZseVNPVTdHTDdaRmo0ZHF2Nk5HaTQyVUwxLVFWaThUZEdBNG5qQWdneVlaSU5wNE82YkJaYmx0ckYxbw?oc=5",
+      "source": "Deccan Chronicle",
+      "group": "national_english"
+    },
+    {
+      "title": "Gold Falls Rs 1,273, Silver Drops Rs 2,712 in MCX Trade - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONEF0Y1ZFQlltMDZNMjNUQzRrSU0yOXpSUWE1UDFBNFpqM2JHU05NNGZpbUM1bWFoVEJScnhaSU4xZWJXdDlNZFJsQmpQNi1XYjJZZEJtZlMtYnN2Y29lOXBwM2Vzby1mYVdDU1I3QXpya3hhbFZoeV9XV1dJcHBiVGQxM1JUQk5pT1JWSU1KMm1XLXJ0Z3JFQl9NcmVtcXVpcUZRRHRsdFhVRWRuZEs5Q9IBtgFBVV95cUxOejJEZnQyb19qMGdHa2ZaZFRsQWlEUHN4eTdNbnBOZVo2bzBVcFljbC1QWUJQc3FlUDAzNTZxRThYMnd1V3hXaG1CNnNXZmQwQThiTlFhMHYtQW9YbWtVOGp3dUlhSjcwWVUxNXpRbWlvWUhwYVZLU0FlQkllTHpMXzM4SGxSc095dXFja05BYzloRzZpOTFpWjRKTTB2bzdYbkxqT3E1S05uSV92VTRLYmRvbThEdw?oc=5",
+      "source": "Deccan Chronicle",
       "group": "national_english"
     },
     {
@@ -80,118 +98,106 @@
       "group": "national_english"
     },
     {
-      "title": "ED Conducts Searches in Keralam against Ex-sports Minister, Reporter TV in Messi Event Case - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWEE1LUhXTHJtYXMxY0lPZnVVdHhXVTNXT3kzRlQ5Q0ZrcjNjNGZGaEdyRG54bFN2NTNPSWxBUEpGZURQYVdIbjBDN3U4dkdkUGJPX3N4V29iWndSZGlxRnJqQUpVc256cHVHb0NSNG9aMlNMc0RraVc1LU1zbVkxR0J5M1NyaEl1WnY0OWlhR1B1bWlzQzlnSG0tWHRSOThLdjBCbDAxZmZVWFpvV2pMNlVoNzlzV2xCQlZKWGVaRDBMZUNaVl81VWNGM1VuZ0dKN0hWSTI3bFNXaDV4SzFDVVF6UzFTSjkw0gHuAUFVX3lxTE5zdGJHeWtwSXBHT2RNRFA1WVBlTUtSdTJLN1FILVAtME5KQ1dGN1Y1Skh3U0ZsTzBYVXdrdmVhQ21KREtPTC0zT1VGUU45ZGxzRWZuMGR6ZHhYV0dPOGUzZTZxb2hXclVTNTlGRGNiMlR1LVdxUndPWnZqbDlzRFBzZlhrXzBsNTJBXzd0SFpDY1ZFWF81Vm91UHA5YTVla2Z1VnRTZ1VqRG1HdFN6d1pzODAwb21CcmxmU0ZVbmk1Vzc2X2R3ZVpDQUFBUlZjXzFuaE9KSTh4VzlsNXRRc3dHTWVDR3RKZmJQQWh1aHc?oc=5",
-      "source": "Deccan Chronicle",
-      "group": "national_english"
-    },
-    {
-      "title": "Devotees Face 18-Hour Wait for Darshan in Tirumala - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV1V3Qmd5MGM3OVRvN3pwN3FPV1QyaGUxQUZfZXQzeklVcTk5U09xeHdKS3NYdTgyRjlkVWxUMWp0ZXFMbnZwVFpuMmpRQzJjUHhleVQzS25naUdaSFQxWTA4cXAzRmw3OHJ0MWQ2ZjY4RFNtaXMySjlYSVNsM3FfWlQycG5Ddlk2bU9UcVB0ZXZuM1dwV1hwNzhPa0o1Tk9mb1J3b28wa3k2azdBc3BDV3VQSDFqT0XSAbwBQVVfeXFMUHg3SEp4ai0tMGFqS18tRGNQeXlzNzFvVnoxamR4cTVTU1dxdjZETVphZkM2dkdCd3hJVVJaeDdJWUFyeFB4MWFyR1lLYUxYWnhLeFdLME50cDZvVTRfZmlhRm1wc2J4Q2ItZUljQ2VNU3JOTHdqNmtlbWxycldzOVVRX3k4SFFoN0FuTk8wR0oteWV0MEtscnhqMlB5UTQySVlaQjNNelZYYmdXZGtGM1htb3VBYjlvOEF6dFg?oc=5",
-      "source": "Deccan Chronicle",
-      "group": "national_english"
-    },
-    {
-      "title": "Olympic Boxing Champion Imane Khelif Wins Her First Pro Bout - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVdyYjRNWXFlbkJad1ZvdlYtZ0hGQXpZbDNHN3VSbFdjcHA2amc2VTVqeWx2T1ItejlqZlZmcGJfTUdVdDF6MVZuOVRCaEVEWEtfY0pJNjE0VUdfeG96S0tOUFRVYVFSNlczSHQxLUtkWE1YeTQyWVNBVzN2cUs2QXNXUTlUZHp2Zkk0SV9ORkxpUklDTzZQS1YzWEpyVy1rUzJvbHBTcG9GcmvSAbABQVVfeXFMT2NwU18zQmpwUmhHZTg4UGxha05INF93cV8wcVByRGJaMGhTdFdWaWdZSFI3enUxNXJtUU1qWDl4bWRRdU5mZGJ4MjBYQkM2VFZKNlEtSkZwTm5yT1BLcDFEYXNlZWlkY2pqa1lONWFuRm1DTVBsSE1kXy1HOWNMVHBpOWdjUjlhSEpSUG9rWC12MHhXcExqb05zSm1rbmZVdzVZLXFFTnd6SnIxV2FKWHU?oc=5",
-      "source": "Deccan Chronicle",
-      "group": "national_english"
-    },
-    {
-      "title": "\u0906\u0938\u0928\u0938\u094b\u0932 \u0916\u0926\u093e\u0928 \u0939\u093e\u0926\u0938\u093e: \u0915\u093f\u0938\u0940 \u0915\u094b \u092a\u093f\u0924\u093e \u0924\u094b \u0915\u093f\u0938\u0940 \u0915\u094b \u092a\u0924\u093f \u0915\u093e \u0907\u0902\u0924\u091c\u093c\u093e\u0930",
-      "link": "https://www.bbc.com/hindi/articles/cq98xx7pnpgeo?at_medium=RSS&at_campaign=rss",
+      "title": "\u092e\u094b\u0939\u0928 \u092d\u093e\u0917\u0935\u0924 \u0928\u0947 \u0936\u093e\u0926\u0940 \u0914\u0930 \u092c\u091a\u094d\u091a\u0947 \u092a\u0948\u0926\u093e \u0915\u0930\u0928\u0947 \u0915\u094b \u0932\u0947\u0915\u0930 \u0910\u0938\u093e \u0915\u094d\u092f\u093e \u0915\u0939\u093e \u0915\u093f \u0935\u093f\u092a\u0915\u094d\u0937\u0940 \u0928\u0947\u0924\u093e\u0913\u0902 \u0928\u0947 \u0909\u0920\u093e\u090f \u0938\u0935\u093e\u0932",
+      "link": "https://www.bbc.com/hindi/articles/cwvg2gdp9k81o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Hindi",
       "group": "national_hindi"
     },
     {
-      "title": "\u092a\u0902\u091c\u093e\u092c \u092e\u0947\u0902 \u0938\u093f\u0902\u0917\u0930 \u0917\u0941\u0930\u0941 \u0930\u0902\u0927\u093e\u0935\u093e \u0915\u0947 \u0918\u0930 \u092a\u0930 \u092b\u093e\u092f\u0930\u093f\u0902\u0917, \u092a\u0941\u0932\u093f\u0938 \u091c\u093e\u0902\u091a \u092e\u0947\u0902 \u091c\u0941\u091f\u0940",
-      "link": "https://www.bbc.co.uk/hindi/live/cqdr11pj0473t?at_medium=RSS&at_campaign=rss",
+      "title": "\u092c\u0930\u094d\u0932\u093f\u0928 \u092e\u0947\u0902 \u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928, \u0924\u0941\u0930\u094d\u0915\u0940 \u0914\u0930 \u092c\u094d\u0930\u093f\u091f\u0947\u0928 \u0938\u092e\u0947\u0924 \u0906\u0920 \u0926\u0947\u0936\u094b\u0902 \u0915\u0947 \u0935\u093f\u0926\u0947\u0936 \u092e\u0902\u0924\u094d\u0930\u093f\u092f\u094b\u0902 \u0915\u0940 \u092c\u0948\u0920\u0915",
+      "link": "https://www.bbc.co.uk/hindi/live/cke898401r7vt?at_medium=RSS&at_campaign=rss",
       "source": "BBC Hindi",
       "group": "national_hindi"
     },
     {
-      "title": "\u0924\u092e\u093f\u0932\u0928\u093e\u0921\u0941: \u0939\u093e\u0908 \u0915\u094b\u0930\u094d\u091f \u0928\u0947 \u0926\u0940 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u092a\u0924\u093f \u0936\u093e\u0938\u0928 \u0932\u0917\u093e\u0928\u0947 \u0915\u0940 \u091a\u0947\u0924\u093e\u0935\u0928\u0940, \u0915\u094d\u092f\u093e \u0909\u0938\u0915\u0947 \u092a\u093e\u0938 \u0939\u0948 \u092f\u0939 \u0905\u0927\u093f\u0915\u093e\u0930 \u0939\u0948?",
-      "link": "https://www.bbc.com/hindi/articles/c98r77868g4xo?at_medium=RSS&at_campaign=rss",
+      "title": "\u0938\u094b\u0939\u0930\u093e\u092c\u0941\u0926\u094d\u0926\u0940\u0928 \u092e\u093e\u092e\u0932\u093e: \u0938\u0941\u092a\u094d\u0930\u0940\u092e \u0915\u094b\u0930\u094d\u091f \u0915\u0947 \u0938\u0935\u093e\u0932 \u0914\u0930 92 \u0917\u0935\u093e\u0939\u094b\u0902 \u0915\u0947 \u0905\u092a\u0928\u0947 \u092c\u092f\u093e\u0928 \u0938\u0947 \u092a\u0932\u091f\u0928\u0947 \u0915\u093e \u0905\u092d\u093f\u092f\u0941\u0915\u094d\u0924\u094b\u0902 \u0915\u0947 \u092c\u0930\u0940 \u0939\u094b\u0928\u0947 \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0905\u0938\u0930 \u092a\u0921\u093c\u093e",
+      "link": "https://www.bbc.com/hindi/articles/cm4gngdnwy83o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Hindi",
       "group": "national_hindi"
     },
     {
-      "title": "\u090f\u092a\u0938\u094d\u091f\u0940\u0928 \u092b\u093c\u093e\u0907\u0932\u094d\u0938 \u092a\u0930 \u091f\u094d\u0930\u0902\u092a \u0915\u094d\u092f\u094b\u0902 \u0918\u093f\u0930\u0947, \u0935\u093f\u0927\u0947\u092f\u0915 \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0939\u0948 \u0914\u0930 \u0915\u092c \u091c\u093e\u0930\u0940 \u0939\u094b\u0902\u0917\u0947 \u0928\u090f \u0926\u0938\u094d\u0924\u093e\u0935\u0947\u091c\u093c?",
-      "link": "https://www.bbc.com/hindi/articles/cq074429lpkjo?at_medium=RSS&at_campaign=rss",
+      "title": "\u0924\u092e\u093f\u0932\u0928\u093e\u0921\u0941 \u0915\u0947 \u0938\u0940\u090f\u092e \u0935\u093f\u091c\u092f \u092a\u0930 \u092d\u094d\u0930\u0937\u094d\u091f\u093e\u091a\u093e\u0930 \u0915\u093e \u0906\u0930\u094b\u092a, \u090f\u0915 \u092b\u093c\u094b\u0928 \u0915\u0949\u0932 \u091c\u093f\u0938 \u092a\u0930 \u092c\u0922\u093c\u093e \u0938\u093f\u092f\u093e\u0938\u0940 \u0918\u092e\u093e\u0938\u093e\u0928",
+      "link": "https://www.bbc.com/hindi/articles/cmy0ee0zedn9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Hindi",
       "group": "national_hindi"
     },
     {
-      "title": "\u092f\u0942\u092a\u0940 \u091a\u0941\u0928\u093e\u0935: \u092e\u093e\u092f\u093e\u0935\u0924\u0940 \u0928\u0947 \u091c\u093e\u0930\u0940 \u0915\u0940 20 \u092a\u094d\u0930\u0924\u094d\u092f\u093e\u0936\u093f\u092f\u094b\u0902 \u0915\u0940 \u0924\u0940\u0938\u0930\u0940 \u0938\u0942\u091a\u0940, \u0905\u092c \u0924\u0915 70 \u0928\u093e\u092e\u094b\u0902 \u0915\u093e \u090f\u0932\u093e\u0928",
-      "link": "https://www.amarujala.com/lucknow/up-elections-mayawati-releases-third-list-of-20-candidates-70-names-announced-so-far-2026-12-18",
+      "title": "PSL \u0938\u0947 \u0935\u093f\u0930\u093e\u091f \u0915\u094b\u0939\u0932\u0940 \u0915\u094b \u092e\u093f\u0932\u093e 462 \u0915\u0930\u094b\u0921\u093c \u0915\u093e \u0911\u092b\u0930?: \u0932\u0932\u093f\u0924 \u092e\u094b\u0926\u0940 \u0928\u0947 \u092b\u093f\u0930 \u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0915\u0940 \u0909\u0921\u093c\u093e\u0908 \u0927\u091c\u094d\u091c\u093f\u092f\u093e\u0902, \u0909\u0924\u093e\u0930 \u0926\u093f\u092f\u093e \u0938\u093e\u0930\u093e \u0928\u0936\u093e",
+      "link": "https://www.amarujala.com/cricket/psl-franchise-offers-virat-kohli-usd-50-million-contract-lalit-modi-slams-alternative-reality-claim-2026-12-19",
       "source": "Amar Ujala",
       "group": "national_hindi"
     },
     {
-      "title": "\u0907\u0902\u0921\u093f\u092f\u093e \u092c\u094d\u0932\u0949\u0915: \u0936\u0930\u0926 \u092a\u0935\u093e\u0930 \u0915\u093e \u0926\u0932 \u0930\u093e\u0939\u0941\u0932 \u0917\u093e\u0902\u0927\u0940 \u0915\u0940 \u091f\u093f\u092a\u094d\u092a\u0923\u0940 \u092a\u0930 \u0915\u094d\u092f\u094b\u0902 \u092d\u0921\u093c\u0915\u093e? \u0915\u0939\u093e- \u0938\u092e\u094d\u092e\u093e\u0928 \u0915\u0930\u0924\u0947 \u0939\u0948\u0902, \u0932\u0947\u0915\u093f\u0928 \u0938\u091a \u092c\u0924\u093e\u0928\u093e \u091c\u0930\u0942\u0930\u0940",
-      "link": "https://www.amarujala.com/india-news/ncp-sp-slam-rahul-gandhi-comment-on-sharad-pawar-over-delimitation-act-2026-12-18",
+      "title": "\u0930\u093e\u091c\u0938\u094d\u0925\u093e\u0928 \u092e\u0947\u0902 \u0938\u093e\u0902\u0938\u0926 \u092a\u0930 \u090f\u092b\u0906\u0908\u0906\u0930 \u0926\u0930\u094d\u091c: \u0915\u093f\u0938 \u0915\u0947\u0938 \u092e\u0947\u0902 \u0939\u0928\u0941\u092e\u093e\u0928 \u092c\u0947\u0928\u0940\u0935\u093e\u0932 \u092b\u0902\u0938\u0947, \u092a\u0941\u0932\u093f\u0938 \u0938\u0947 \u092d\u0940 \u092d\u093f\u0921\u093c\u0928\u0947 \u0915\u093e \u0939\u0948 \u0906\u0930\u094b\u092a",
+      "link": "https://www.amarujala.com/rajasthan/fir-registered-against-an-mp-in-rajasthan-what-case-has-landed-hanuman-beniwal-in-trouble-2026-12-19",
       "source": "Amar Ujala",
       "group": "national_hindi"
     },
     {
-      "title": "\u0932\u0941\u0927\u093f\u092f\u093e\u0928\u093e \u092e\u0947\u0902 \u0938\u0930\u0915\u093e\u0930\u0940 \u090f\u0915\u0947-47 \u0938\u0947 \u0939\u0924\u094d\u092f\u093e: \u0939\u0947\u0921 \u0915\u093e\u0902\u0938\u094d\u091f\u0947\u092c\u0932 \u0928\u0947 \u092a\u0924\u094d\u0928\u0940 \u0914\u0930 \u0909\u0938\u0915\u0947 \u0926\u094b\u0938\u094d\u0924 \u0915\u094b \u092e\u093e\u0930\u093e, 12 \u0918\u0902\u091f\u0947 \u092c\u093e\u0926 \u092e\u093f\u0932\u0947 \u0936\u0935",
-      "link": "https://www.amarujala.com/punjab/ludhiana/head-constable-killed-his-wife-and-her-friend-using-a-government-issued-ak-47-in-ludhiana-2026-12-18",
+      "title": "\u092f\u0942\u092a\u0940: \u0926\u094b\u0928\u094b\u0902 \u0935\u093f\u0915\u0932\u094d\u092a \u0916\u094b\u0932\u0915\u0930 \u091a\u0932\u0928\u093e \u091a\u093e\u0939\u0924\u0947 \u0939\u0948\u0902 \u0938\u0902\u091c\u092f \u0928\u093f\u0937\u093e\u0926, \u092d\u093e\u091c\u092a\u093e \u092a\u0930 \u092c\u0928\u093e \u0926\u092c\u093e\u0935 \u092c\u0922\u093c\u093e \u0938\u0915\u0924\u093e \u0939\u0948 \u0938\u0940\u091f\u094b\u0902 \u0915\u0940 \u0938\u0902\u0916\u094d\u092f\u093e",
+      "link": "https://www.amarujala.com/lucknow/up-sanjay-nishad-prefers-to-keep-both-options-open-pressure-on-the-bjp-could-lead-to-an-increase-in-the-numb-2026-12-19",
       "source": "Amar Ujala",
       "group": "national_hindi"
     },
     {
-      "title": "\u0926 \u092c\u094b\u0928\u0938 \u092e\u093e\u0930\u094d\u0915\u0947\u091f \u0905\u092a\u0921\u0947\u091f: \u0938\u0947\u0902\u0938\u0947\u0915\u094d\u0938 300 \u0905\u0902\u0915 \u0938\u0947 \u091c\u094d\u092f\u093e\u0926\u093e \u0917\u093f\u0930\u093e, \u0928\u093f\u092b\u094d\u091f\u0940 25600 \u0915\u0947 \u0928\u0940\u091a\u0947; \u091c\u093e\u0928\u0947\u0902 \u092c\u093e\u091c\u093e\u0930 \u0915\u093e \u092a\u0942\u0930\u093e \u0939\u093e\u0932",
-      "link": "https://www.amarujala.com/business/bazaar/sensex-drops-over-300-points-nifty-slips-below-25-600-amid-crude-oil-surge-and-boj-rate-hike-2026-12-18",
+      "title": "\u092e\u094c\u0938\u092e: \u0909\u0924\u094d\u0924\u0930 \u092d\u093e\u0930\u0924 \u092e\u0947\u0902 \u0915\u0921\u093c\u093e\u0915\u0947 \u0915\u0940 \u0920\u0902\u0921, \u092a\u0939\u093e\u0921\u093c\u0940 \u0930\u093e\u091c\u094d\u092f\u094b\u0902 \u092e\u0947\u0902 \u092c\u0930\u094d\u092b\u092c\u093e\u0930\u0940 \u0938\u0947 \u091c\u092e\u0947 \u0928\u0926\u0940-\u0928\u093e\u0932\u0947; \u0926\u093f\u0932\u094d\u0932\u0940 \u092e\u0947\u0902 \u0914\u0930 \u0917\u093f\u0930\u0947\u0917\u093e \u092a\u093e\u0930\u093e",
+      "link": "https://www.amarujala.com/delhi-ncr/weather-severe-cold-in-north-india-snowfall-in-hilly-states-mercury-to-drop-further-in-delhi-2026-12-19",
       "source": "Amar Ujala",
       "group": "national_hindi"
     },
     {
-      "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-      "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+      "title": "Trump Isn\u2019t the Only President That Jensen Huang Pushed on China",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
       "source": "New York Times",
       "group": "us"
     },
     {
-      "title": "Trump\u2019s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
+      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+      "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
       "source": "New York Times",
       "group": "us"
     },
     {
-      "title": "Takeaways From Lutnick\u2019s Senate Testimony on Nvidia and Megaspeed",
-      "link": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+      "title": "Nvidia\u2019s Board Tells Congress It Had to Bring Jensen Huang Back",
+      "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
       "source": "New York Times",
       "group": "us"
     },
     {
-      "title": "Dan Bishop, Who Led Trump\u2019s Election Fraud Inquiry, Resigns",
-      "link": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html",
+      "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+      "link": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
       "source": "New York Times",
       "group": "us"
     },
     {
-      "title": "15-year-old suspect in fatal beating of Jacky Liang released to mother\u2019s custody",
-      "link": "https://www.washingtonpost.com/nation/2026/12/17/jacky-liang-case-15-year-old-suspect-released-mothers-custody/",
+      "title": "Judge chides prosecutor for delay in reporting rejection of Comey indictment",
+      "link": "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/",
       "source": "Washington Post",
       "group": "us"
     },
     {
-      "title": "Migration to the U.S. hits a low not seen since the 1950s",
-      "link": "https://www.washingtonpost.com/nation/2026/12/17/us-census-data-reveals-lowest-international-migration-decades/",
+      "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook",
+      "link": "https://www.washingtonpost.com/politics/2026/12/18/trump-says-he-would-like-fire-federal-reserve-governor-lisa-cook/",
       "source": "Washington Post",
       "group": "us"
     },
     {
-      "title": "Lutnick lays blame over Nvidia scandal elsewhere as senators demand answers",
-      "link": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
+      "title": "Judge forbids Trump administration from sending immigrants to Guant\u00e1namo Bay",
+      "link": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
       "source": "Washington Post",
       "group": "us"
     },
     {
-      "title": "How a first-time photographer captured the dawn of flight",
-      "link": "https://www.washingtonpost.com/nation/2026/12/17/how-first-time-photographer-captured-first-airplane-flight/",
+      "title": "Florida officials to revisit decision not to file charges in death of camper",
+      "link": "https://www.washingtonpost.com/nation/2026/12/18/florida-officials-revisit-decision-not-file-charges-death-camper/",
       "source": "Washington Post",
       "group": "us"
+    },
+    {
+      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "source": "The Guardian",
+      "group": "eu"
     },
     {
       "title": "Egypt to train new police force in Gaza after deal with Trump\u2019s Board of Peace",
@@ -212,32 +218,26 @@
       "group": "eu"
     },
     {
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "source": "The Guardian",
-      "group": "eu"
-    },
-    {
-      "title": "US strike kills three 'narco-terrorists' in Caribbean",
-      "link": "https://www.dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429?maca=en-rss-en-all-1573-rdf",
+      "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+      "link": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
       "source": "Deutsche Welle",
       "group": "eu"
     },
     {
-      "title": "Bondi attack may not have been preventable, Australia inquiry says",
-      "link": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf",
+      "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+      "link": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
       "source": "Deutsche Welle",
       "group": "eu"
     },
     {
-      "title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
-      "link": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf",
+      "title": "Trump calls Taiwan-made chips 'made in China'",
+      "link": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
       "source": "Deutsche Welle",
       "group": "eu"
     },
     {
-      "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
-      "link": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf",
+      "title": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+      "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
       "source": "Deutsche Welle",
       "group": "eu"
     }
