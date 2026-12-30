@@ -1,52 +1,64 @@
 {
-  "updated": "2026-12-29 07:31:35.970905",
+  "updated": "2026-12-30 06:58:03.905360",
   "headlines": [
     {
-      "title": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
-      "link": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece",
+      "title": "Parliament Winter Session Day 7 LIVE: Will name MPs who disrupt House during obituary references, says Speaker Om Birla",
+      "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece",
       "source": "The Hindu",
       "group": "national_english"
     },
     {
-      "title": "K. Jayakumar, former Keralam Chief Secretary and TDB president, cremated with full State honours",
-      "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-former-keralam-chief-secretary-and-tdb-president-cremated-with-full-state-honours/article71867836.ece",
+      "title": "Cracks develop in 20 houses after land subsidence in Jharkhand\u2019s Palamu",
+      "link": "https://www.thehindu.com/news/national/jharkhand/cracks-develop-in-20-houses-after-land-subsidence-in-jharkhands-palamu/article71871644.ece",
       "source": "The Hindu",
       "group": "national_english"
     },
     {
-      "title": "Top 10 Tamil films of 2026: \u2018Dorothy,\u2019 \u2018Baththa,\u2019 \u2018Irandu Vaanam\u2019 and more",
-      "link": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
+      "title": "When Fort Kochi\u2019s viral Christmas tree glows blue with more than 200,000 lights",
+      "link": "https://www.thehindu.com/life-and-style/when-fort-kochis-viral-christmas-tree-glows-blue-with-more-than-200000-lights/article71868357.ece",
       "source": "The Hindu",
       "group": "national_english"
     },
     {
-      "title": "Clashes erupt at\u00a0CITU transport strike\u00a0called\u00a0to protest\u00a0encounter of truck driver",
-      "link": "https://www.thehindu.com/news/national/west-bengal/transport-services-begin-going-back-to-normal-in-west-bengal/article71867743.ece",
+      "title": "Keralam 2026, the year in review",
+      "link": "https://www.thehindu.com/news/national/kerala/keralam-2026-a-year-in-review/article71871510.ece",
       "source": "The Hindu",
       "group": "national_english"
     },
     {
-      "title": "'Wear large tilak': Azam Khan to Akhilesh; recalls 'don't turn Muslim' advice to Mulayam",
-      "link": "https://timesofindia.indiatimes.com/india/wear-large-tilak-to-get-votes-sp-leader-azam-khan-advises-akhilesh-recalls-dont-become-muslim-advice-to-mulayam/articleshow/137127110.cms",
+      "title": "'Oppn's lies exposed': PM Modi reacts to high-voltage Parliament debate on tribal welfare",
+      "link": "https://timesofindia.indiatimes.com/india/oppositions-lies-exposed-pm-modi-reacts-to-high-voltage-parliament-debate-on-tribal-welfare/articleshow/137158937.cms",
       "source": "Times of India",
       "group": "national_english"
     },
     {
-      "title": "'Bring a broom': Bihar headmaster suspended after video of chanting, exorcism goes viral",
-      "link": "https://timesofindia.indiatimes.com/city/patna/bring-a-broom-shes-possessed-bihar-headmaster-suspended-after-video-of-chanting-exorcism-goes-viral/articleshow/137130082.cms",
+      "title": "SP-Congress seat-sharing deadlock to end today? Priyanka meets Akhilesh again",
+      "link": "https://timesofindia.indiatimes.com/india/up-elections-sp-congress-seat-sharing-deadlock-to-end-today-priyanka-gandhi-meets-sp-leaders-again/articleshow/137160444.cms",
       "source": "Times of India",
       "group": "national_english"
     },
     {
-      "title": "'Kabristans will go to Pakistan,' says UP CM Yogi Adityanath; SP slams 'foolish' remark",
-      "link": "https://timesofindia.indiatimes.com/india/kabristans-will-go-to-pakistan-says-up-cm-yogi-adityanath-sp-slams-foolish-remark/articleshow/137129842.cms",
+      "title": "WTC Final Scenarios: What are India's chances after rain washes out AUS vs NZ Test?",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/wtc-final-scenarios-what-are-indias-chances-after-rain-washes-out-australia-vs-new-zealand-3rd-test/articleshow/137159850.cms",
       "source": "Times of India",
       "group": "national_english"
     },
     {
-      "title": "'India's role of grave concern': Bangladesh summons envoy over Hasina return bid",
-      "link": "https://timesofindia.indiatimes.com/india/bangladesh-summons-indian-high-commissioner-day-after-former-pm-sheikh-hasinas-failed-return-bid/articleshow/137128939.cms",
+      "title": "'Beijing's India outreach took a hit after Op Sindoor': Pentagon flags China-Pakistan ties",
+      "link": "https://timesofindia.indiatimes.com/india/beijings-india-outreach-took-a-hit-after-op-sindoor-pentagon-flags-china-pakistan-ties-in-new-report/articleshow/137159006.cms",
       "source": "Times of India",
+      "group": "national_english"
+    },
+    {
+      "title": "Delhi couple killed as SUV falls into Himachal gorge after overtaking bid - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVDdUTFlxZ0pTRklTenpKNkFwcnN5SEROcnhuVGtnVklkeTlBT1lZMjNJcDltOE1MalhhdlFzQ3BKcnZ3SXhrY1J4dFFGRWJpZXhmckhqMkVEUlRLSkVkYVRhdGktVm5XQUEtMVBiSG14XzVJWkhlRjd5aGt6RGdPWGFZVEpVdFNYRnBBS0Jkd3V5MjU3bXdNeWxyV2lrSFZsZ1oyNEY4Tk96Rm9PakRSTlBROVR5X2l5cGFJZzR4M2HSAccBQVVfeXFMUHVKdU85Vk5KdFE1VnpKV3pHUmRQMGRuOTVMQjhTRFlhX25yckhBc1Zxa3otSTF1WjJlN3BfRWI0ZXMxSW9uOE10WEVsMjZ6TndodnBQdnhwa1lDVEZULXdZcThHQ2d2X3NMNUphSVZRUjVheWpYdVg4VkFINVJsUFVlZlU5czhLenVOSUx0YnJvTFNSRmVVbUpIa3VSa1RQM1hweDJLRm9aODJOS2lPWkhsLTMzb1VHampyLVFwbU4teTZ0RktCYw?oc=5",
+      "source": "Indian Express",
+      "group": "national_english"
+    },
+    {
+      "title": "Day after Hasina tried to enter Bangladesh, Dhaka summons Indian High Commissioner - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaHJhZmRZNkh0RVlsYWstbVJLVjBwbjNJUV9ybmVVdW1LcXIxVTN6LVJSTWpkTERpRF9WV013MHlZS256bW9La2Y0Z205ZEZaLXJfMmxQRlFEUEg3a3pQclJZTlpvaHJ3R1pYS2FSQ00xT2dyR2FaNTRnWUpCeEhpQThrcFFWRTlXd24wckdjSVRPaXZRb1Z6aFVxRUU2aGltVE0wRUtERmJDOTR4c3JOTFpzblRLRHc5SV9IN3RwRW9jZVZlZmU2Nm5BcnRuaU45TEllNjc3c3lLTHIy0gHjAUFVX3lxTE5Mb2kzNWlHSzZORjRwMDQzTzlzTDlkS0RpSm91QzVqTFN5V2RhV0dwWFZJN3dsT1gyT1VzZEMtS0U3OU53MkkwaUI3aG1lNmlNM2hhY0ttMjZsSEdydHRDZHdKekt3Mm5OSUVRS0lhWmcxaGxZU1VPRWtfaTE4ZExtTDd1U08zdVNFRG5wUmJUWjBnR0t3MkFQaktaNFdVYlpJV1BIclhnRnRPeHI5Y2lKUHdBUUIxMEozWU9aT3dyencxUUpPMkhEbHA4LXU2eHZsQVJ5VkxVbG1YWmF4UXNhSVFZ?oc=5",
+      "source": "Indian Express",
       "group": "national_english"
     },
     {
@@ -56,117 +68,111 @@
       "group": "national_english"
     },
     {
-      "title": "End power struggle by January 15 or face action: Ultimatum to Tata Trusts - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZjhra1VPVlZhSnhtbm1qNVZtRmQxZmxMcFhoSGxMeXNyNE4xMUh5eUdLVGJRSkJaYXVDX3hzUHRiUjdCaHNMYWc5dl9kYms3LVd1QUZabmI0bEo3TG9aUXlNaFJEV2toaHNTOFhzZDRydHpvb2hzdzVVYXJzZ1NWZWd0dV9KZFhtVkhCdDJsY1lnT0xtanZkNktLZmVlaVdfUkZscUxlclNkTDRUSnh4LUo4VDhlUk44RTZlQmltLVZOdHpvOHhLUjE1eVV0V05mVk01bWx30gHcAUFVX3lxTE1VTHFRVzk0NkZlREdWVkg1RXRuZlViR1l2UEJxVjhlamVBUUwwZXNOU2Ywd0VZSEIzX3lYcWQ1ZFpVVFIxdzNEc1pCQzJMTEd5WU56TVltX2F0YWl6OHRQR1VkQThwSVFEOG1LX3ZCYjRHYTBXemFQc1BVeUYtbzRQQXFoT1JWSmxiVF92TFVIQTVfSnVfNG9XZ2QzcUdaR3hwUjVHRUtDRUo0YWdVYnNjZEIyYWgwVm9GUDNvNEEzdjgzSUlSUks2TEUxUTFmaVdNR2N2cUYxZnhZaFo?oc=5",
+      "title": "Dhaka refused her entry, so extradition request becomes a joke: Sheikh Hasina\u2019s son - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcGFaN2ZZUkRIWnF1cmtVOG5jbmpBMGFSTDQ2eVEwcEQyZXk3bGZmRXNkS0t1Q203ZGNoNENSem5Xb2J4ejIxa0FyRC10ZjNyd2NUQkgzcFBtR0RXaHVOWHZHelJ0VDVlbTlmUDl5dmlLYm9EVFNZZzNhM3drSDltcjBSa0VYMEltTDFyUzFnT0tTMURTNTFDdGdTV21zblIxRTI4OVNMVU1SNDhNVlE1ZW84bmZVOG8zRWljbGo2bjQwQlBjMmdjMUdySm9nUdIB1AFBVV95cUxNNjljZnhMU2IwbHMwNzd0OTNfbTZhMUJzUWlRdHVWaEc3OGZHVUxSMVYtX3YwekkteXJMR0t3MmlaaGNMVks2bUNWZjJUcDc1T0tCbXhGV3Rpb1A4M3NBZGFnMUFOVzFWSExsWFRYaWVSLVlvdDFSYkNWM3l2OHp2VEFDODBuRjB2N3FlS1NURXp6N1R1NC1ZeGxsaEo3TEw1SUxlSndxYnZwMjhzcHZkZHBwTUMtSzhNQlM3d2xVbWxCZmtzZFFlTWRaSUpVNFRjMG05Rg?oc=5",
       "source": "Indian Express",
       "group": "national_english"
     },
     {
-      "title": "English classes and chocolates: How US couple allegedly drew kids to Jaipur home - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcG5PdUJjRHR6SzdEUThMblZaenBESWNPd29zclMtTUROR0NaREJjWWd5T0FpQmFBZkNDR2QxRzhacngwQi1vSE5ZdnFCUWMzdVRkcmZlZXB3eUU2Wm1zTGVHMVVNS1JDamp1MDJrT0t4VHVyZ3BXWW1wTWZSNERvUUdMakhOV3JBdW1kbmdNNngwVzdlSGlaQTBBd3EzeGJVZFkzRkR4cnhVYVlMUUJabWlKMDdOb3lRaXA3UHQ3WTdOMzN1YWxSU1lSUFZNTkMw0gHXAUFVX3lxTE10ekZ4aEk2QUtsWU90aXJUWlpmNENkZmhZa1N4ODlBN0VNMldHam5oUjFQMnUzaDZUZi1GSFZRb3RWQ3pSdE54eGlOOE9sSDNET1FCRnEwSktzN2t4Z3hiRFo0R2czdHg4bGpBdjJpdzA2WWlNYU5fTmJfNmpZZy13OXFBMnM5MFl0WENIY1l6eHBmaDQwOG0xa2MwVjVGWkM2QnNJUHhudXd5d1ctRHdNZXUtYlpvYUVCNGpKckt4Y0ZHN1dzUll4OWVKYnRoVkRYd3VUTzc4?oc=5",
-      "source": "Indian Express",
-      "group": "national_english"
-    },
-    {
-      "title": "Sheikh Hasina wants to return; Bangladesh wants her extradited. What is the difference? - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZTNWY2xVekFPeE1hT0paNW5ibDVRMmxRRl92N2J6QkNQWXhWWGlzWmxuVVNHcFUxUE5vSXZlZlBlaHo5SHJCN25odktpVnpvc2Q1ZlE5NUdvdWRsTzdUWWtGaGt6endSM19oV1lFNlQwMlh5X2JIbWE0WW5TeG9VcE83a1ozRTlZTkdLY2ZlRF9PRFJ6bFZFc3ZOeVRmM00yakZ4eFRGRG5DVWFvWlowUGZsejlZX0lxT1B6VmZ2RWpQOVdmOXJGUHAwUEHSAdMBQVVfeXFMUEJFRUJiYmxRc1MzV0FJZEdPNjhHMy1PLVd2YklyczBvWF83bVhTWVFWRUpSdWEweFlrbThYaHU1cVJpSndxaFpiY0pxR1lYVkZpRHNwOEhKZmhxbDd6QklmaG5yNGp1VDhyaElDWnEtbkFYTFV3d05qeEhJSkRTSEptZU5wbU5JeHVFNlRHVTh5RElYRGVqajVhOGpjdlN1MWVrdzBOclNfN2pyTlRpamNmSm1IUGliSXdCMW41dndnNzhLeGJGUDFOVlBpTjRfSWwwSQ?oc=5",
-      "source": "Indian Express",
-      "group": "national_english"
-    },
-    {
-      "title": "How The Govt Exterminated The Cockroach Revolution - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0JLVFlYcDgySVdyZVAxRWZzN0xMWU5aZHBfbEZmMVJhWEJQTURWM0JBdE9xM0IzemFiSlYzT1hlMTRnVnpFcG9hd05MRi15U20yaWVQbkVfeExtQTgzZ2pqZG9SQThhRldnZFVkcVNlMjNLdHhjRlh3ZF94ODM4XzNqZ0kwaEV5N2JOOXlvd0pmeUw1SEViQUNoM0hnNzkybWljeXlzYTFhNUk3WlHSAbMBQVVfeXFMUC10YUVpcVpIX3JFemNMVzNYZldHOFpaeWdEUDJYcXpxc1E5dERkNmFPNHNfU3ZzZURHYXVRbUYxamlEdDRoSE1VZjczc28waFZFbWd4Rzl3U2JfU0hXWnZzdUNRMl9pMGlzVFFYbDVxYURzQ2NNT3dseTA1dnBMMFg1TUdlZW9vODFUYzUzWW5Sc0NScENXTTBXSXZ5VkJreXFsdXZsWmxHcjkxNm4tckVSSnM?oc=5",
+      "title": "AP Opens AWARE Platform To Start-Ups - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHZxZkpnNTgzWVpEbGF6MWN5T2RjT3VDdmktZGwtd3RwYnVwUUlPYVI0WjBHcTlCRTg0WjcxS0UzVUpnclpHbWMwWS1WVG9RRXF0al83SEpJZ1VERjZ6b0ZVNlpqUXNvSk1yZFRtVFJ2VUhHRktzVldWV0V1eVk5RU9zTmpNNGhDb2VfLWFINF82NnBVS1c5dUV0c1RlblppT0ZtRnN3RmZfc0HSAbABQVVfeXFMTTg3cFMtdHNyOTlsRmY1TDVXRGRMV2pnV3VxSldJZE5CcEpBcVl3WHYzeFM3aFB0eTZyS0JrZ2dheDZJV21hQ085VUFyRThVaEItMkhGTmVHU213bFBCaFdEb25oWEtzSVRCTnM2UEpEbXE4MGdOYmMzOHNBei1GN0pXOW5JRHpJVVJLUkxDWm1HMV96aGUtZmdaaWJ2UW9HLW83MUpfc1lEemR0by1zZWY?oc=5",
       "source": "Deccan Chronicle",
       "group": "national_english"
     },
     {
-      "title": "NCP Stages Hasina Hanging Protest in Dhaka, HQ Demolished - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc2c0WllnTUMzMk0xejJHcURmeW5sblRTd25LQVo2UUxla0IyTzVfQjlycEQ0THhJSDVZUGRNcEszZVJwVDdsZnM5RjF0akdub2JydnZhUDJrV1Iyb2g3VTh4bHREUW96X2lmRnJSZnVKQ1pUS3ZKMzAyNmNqUHdqOFpqc3NzVVROZmtPcG85UXlvN01oR0JrUGE1b1QwbllFd2RFYWJFOHhHTEw1V0ljUXZ4cU0wS2lNUDdDSXpxa2lFWUhCbDRKNXVB0gHPAUFVX3lxTFB0V0kxSmFKVlF4aF9FX1VaUThKUmtadFRpdmswMjFWZmx1R1BUOEJvRE0ydUhnYm8xdlkxQTVXOFJuN0lCVExDTUVWZ1FyYVhvTDY3Z01jS1dacmc0VnUxRXFMdWh5elJhVlRhN3VJS3VpZGJNMnZnZFFic25nX3A2Ymx6SGhsOC16Z2xNdEVUMHVpV2h2bUlzWEt6ZjZ3VG5vVUw1ZXNjVm0tUldsNU5lUHpyZWJJZ2dYZmhybHp1SXRaZ1d4cXFKSHd5WmpaUQ?oc=5",
+      "title": "Cuban Envoy Slams US Justification for Havana Strikes, Hails India's Restraint Call - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaElwMTgtYTlLR3hCZjBuaDhkUVM0Vi0tZlRlMmludlZiZEJ6bkNqWTc2UjlQb2hjQmJ5SW00RlVHOUN5YmJqWUZaWklTQWVHbU9UOUhZazlRZWJwZTA4bVlmdG9GcFZTRjlzaWJ4R2QzT0lGb1BkdkptLVRiWDFQbzBjc19BU1RzS3RKVV9GcGRsYV9iMDlmY1VFN25GdkRxUEx2dnZxUDR6VVNBNjZBaTB3Qk54dWc0WEstbFQyUmVNWmJDblI1b2E3WkV3SlJfbkHSAdcBQVVfeXFMT0hMaE9zYml6R2FsUTlBczFEbGljU2hfazQ1SUM2eTZ3aWlPZjUteGY3TGcxX3BwaVh0TzNHUEFIZHNYRWYyOFVaeXRyb2M3eGNmSU1hOVFtazRPOEVZVTZQc2tWckRrUXF2TGVkUHdSUkdBUkhCemptSk1jSDFCQWt3eEZhOXNWbHdidGhUd243MVFNV2hmWnk2WTM1dFlib2VBeGhzbzZXTzVBM0pZbWI0M0VmMV8xMUNkbzdIS2dlcVZMTUhEMjRfLUFxaGlXRG1xMWhNR0E?oc=5",
       "source": "Deccan Chronicle",
       "group": "national_english"
     },
     {
-      "title": "Four Flights Cancelled At Lucknow Airport Due To Fog, Low Visibility - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1I3VFlnUG9GVy1sQWhxekFONDRCWk5FX2RtT0YwWGx1QURWckY0RzdYSzJ1UlRNLWgtS2REZTRRSU9pMUhBVThOcHZ6OHRZeVVaUVA2N3Z6NWdFTTNvX0NKVHdwbFZ2bnN6blY1Sk9PZnlpR0NxZFZnOWxlTnZfWXpYa0p5MmV6aTdEWEZhOFRSOUlWczZSZnVIZHZqTkxfMGpLcjN2U1lkMFY2WnBCWGhraFjSAboBQVVfeXFMTjQzZkZXSXpybUQ3MkxoSmg5RFdjS0tYVXctekw0ck5IRkhzTzRGcUJ0VkNIeHlzN21tSjJGeGVJOUNTWEE5Y1dpME52ek9tbERwcXBMNUs2RkZKNnF4ZGR4R1lDekJjOHpTQUQ5VmdxSDE0dFBaWEdQZnh3dl9HQnlVSHIyclNNTE5CX0tZS1I4UFFaV3Ewd25NNDRVaEZXMFp4UXJ5QnNQOV9YOEVnbDZKVlJ3VEZqdVFR?oc=5",
+      "title": "Maldives President\u2019s Aide Denied Entry into India; MEA Probes Matter - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmVCOFRJR2IyUzdjcG1ibldLbnFOMmY4YzNWanJTWkRTcDZhN19HUEVqMzVFZF9feC1tdEwtOG1NNFI3SXZPTlQ5clpfRkNtbmwxWU43by05Nk1EV3F3azNNdGhRN1JIaGtWN0l2ZDQtLWN3TUY0RFhBVWt2VlhUWG5wc082dHFLTzQtLW9zWGNCS0taY0Y0UExBb3FYZ2FtT1F3d2Y1V1NzRWxMQzZLS2lieGItTGZsNGd4MmNXaUPSAcYBQVVfeXFMT0NRTGxacjZTOUtoN3IySGpVZWctMkZrNThGbEQ2aTNvUHNnRnJsYURmem5fXzI0clVBV2VZQVVOQ0gwWkdNbFdxVmlLQU9VMXFBODFMeERCYTFZZ2hwbzlFWWZ4bnFhcEk0VzUyaUlncjJsamtIa05HLTExRkhDQUR6N1RubV82Y2dzMW5JYUxFcGxmWUFsM3hyWk8yVzlQdVZJV0xrVXppVDlUeUszRDE4SUt4WDlvYWVvMmlaT1o3YVZUYkJ3?oc=5",
       "source": "Deccan Chronicle",
       "group": "national_english"
     },
     {
-      "title": "Rupee Weakens 56 Paise To 93.49 On Month End Dollar Demand - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0JoVEtXSVNnYUNjX2lROEpkaVUzZHEzUzIyRDV4Y3pDb0FYakxob2FBTXNQcTlXMTB5d3AyT3N4RXhaRG9WdE85Vks5b3R3MW11M0I4aGhxcGpXRC01Rk5DWFZFWDdBWk5VUWZRMkg4aGpLeGNhNU5qV3dwN3d4SWxBY0xLRFBYNlJ1azJpaUt2VUZLWWJTTmlPMnBLTF9fZ08yeXFJSdIBrAFBVV95cUxPUXZJOHBRNWNlU3FrY1dpV0RSb3NIUXNlVzZVdFBYQXFycFpJUl9pYTJ6YmpMeWVMQjJRemZVTFpMenh2TDhINmRiTjBFN3h1STlrUDBFWnkwN3pnOC01TmJHdWNnZERxbnNoeU9ySkd1Qkxab0I0Y0N1eTFaS0lvdndNT01raHh3ZkU3RS1abUE4bzFwMDJzaHpmV0RsTXlIV0lVY01fYXlqaEM3?oc=5",
+      "title": "Trump Says He Wants \u2018A Free Cuba\u2019; Unclear If Anyone in Country Shares His Vision - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZmNDZ1JVUG16THJXWUh6Sm13Q2RkX1BaMDhQdUZfSFlKRGNGWlIydEktTVVEdnd4ZlM1NnFpTUVFX3BfVld2QlV2ZnEzQTAtLTR1emlGRDFPbXgyU3oyM1k0WG1SeDl5cHRoSmk1WG12RzdhM3hRaHVmanFfeUJSWkFRNzNmcGJuaTFTRGFxRzhWZkVzNUROV0tlek9QbWh4aXNjOXctVGVFdDBBd0NKdmc5T3QyLTN1UTNlWG91Z1pxbWx1Ni1TaC1yakliQdIB0wFBVV95cUxOTGNSR2tWSWl0VkJJVHdYSUduUGZfMXpkMUI1QktGX0EzRUlQQ3BzUDJqUlFlZkFZMWVkY3YzbnRRMmRDcmt5aE9lQ1RZeHM3cGdGejBuUktrUTkzWkRQOVhTdFUwRDQ4VlV2NTRmdWctRUs1ekxrY3p3QmVYX0VuWWJKc0oxYThlME5XcExja3lwTU5adUxPUUgxT2lfckpMTWdva2U2WGloZGhjYklBVExWU2VhTDBXSF9HU3VBc05zcmR0QVlWTFR3aWE4Q05oRGlr?oc=5",
       "source": "Deccan Chronicle",
       "group": "national_english"
     },
     {
-      "title": "\u0936\u0947\u0916\u093c \u0939\u0938\u0940\u0928\u093e \u0915\u094b \u0932\u0947\u0915\u0930 \u092d\u093e\u0930\u0924 \u0915\u0940 \u092c\u093e\u0902\u0917\u094d\u0932\u093e\u0926\u0947\u0936 \u0928\u0940\u0924\u093f \u0915\u093e \u0907\u092e\u094d\u0924\u093f\u0939\u093e\u0928, \u0915\u094d\u092f\u093e \u0915\u0939 \u0930\u0939\u0947 \u0939\u0948\u0902 \u091c\u093e\u0928\u0915\u093e\u0930?",
-      "link": "https://www.bbc.com/hindi/articles/ckd6650ldx8do?at_medium=RSS&at_campaign=rss",
+      "title": "\u092f\u0942\u090f\u0928 \u092e\u0947\u0902 \u092d\u093f\u0921\u093c\u0947 \u0905\u092e\u0947\u0930\u093f\u0915\u093e \u0914\u0930 \u0915\u094d\u092f\u0942\u092c\u093e, \u0930\u0942\u0938 \u0914\u0930 \u091a\u0940\u0928 \u0928\u0947 \u0916\u094b\u0932\u093e \u092e\u094b\u0930\u094d\u091a\u093e",
+      "link": "https://www.bbc.com/hindi/articles/cm4gg0vdxyrgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Hindi",
       "group": "national_hindi"
     },
     {
-      "title": "\u0905\u092e\u0947\u0930\u093f\u0915\u0940 \u0939\u092e\u0932\u0947 \u0915\u0947 \u092c\u093e\u0926 \u0915\u094d\u092f\u0942\u092c\u093e \u092e\u0947\u0902 \u0938\u0921\u093c\u0915\u094b\u0902 \u092a\u0930 \u0909\u0924\u0930\u0947 \u0939\u091c\u093c\u093e\u0930\u094b\u0902 \u0932\u094b\u0917, \u0926\u0947\u0916\u093f\u090f \u0924\u0938\u094d\u0935\u0940\u0930\u0947\u0902",
-      "link": "https://www.bbc.co.uk/hindi/live/cmpddev5ggglt?at_medium=RSS&at_campaign=rss",
+      "title": "\u092a\u094d\u0930\u093f\u092f\u0902\u0915\u093e \u0917\u093e\u0902\u0927\u0940 \u092c\u094b\u0932\u0940\u0902- \u0906\u091c \u0938\u0940\u091f\u094b\u0902 \u0915\u0947 \u092c\u0902\u091f\u0935\u093e\u0930\u0947 \u0915\u093e \u090f\u0932\u093e\u0928 \u0939\u094b\u0928\u0947 \u0915\u0940 \u0909\u092e\u094d\u092e\u0940\u0926",
+      "link": "https://www.bbc.co.uk/hindi/live/ck4gg0921nv5t?at_medium=RSS&at_campaign=rss",
       "source": "BBC Hindi",
       "group": "national_hindi"
     },
     {
-      "title": "\u0915\u094d\u092f\u0942\u092c\u093e \u092a\u0930 \u0939\u092e\u0932\u0947 \u0915\u0947 \u091c\u093c\u0930\u093f\u090f \u0915\u094d\u092f\u093e \u0939\u093e\u0938\u093f\u0932 \u0915\u0930\u0928\u093e \u091a\u093e\u0939\u0924\u0947 \u0939\u0948\u0902 \u0921\u094b\u0928\u093e\u0932\u094d\u0921 \u091f\u094d\u0930\u0902\u092a, \u0905\u092e\u0947\u0930\u093f\u0915\u093e \u0915\u0947 \u0938\u093e\u092e\u0928\u0947 \u0915\u094d\u092f\u093e \u0939\u0948 \u091a\u0941\u0928\u094c\u0924\u0940?",
-      "link": "https://www.bbc.com/hindi/articles/cqgll048r9r0o?at_medium=RSS&at_campaign=rss",
+      "title": "\u0936\u0947\u0916 \u0939\u0938\u0940\u0928\u093e \u0915\u0947 \u092c\u0949\u0930\u094d\u0921\u0930 \u0924\u0915 \u092a\u0939\u0941\u0902\u091a\u0928\u0947 \u0915\u094b \u092c\u093e\u0902\u0917\u094d\u0932\u093e\u0926\u0947\u0936 \u092e\u0947\u0902 \u0915\u0948\u0938\u0947 \u0926\u0947\u0916\u093e \u091c\u093e \u0930\u0939\u093e \u0939\u0948?",
+      "link": "https://www.bbc.com/hindi/articles/c6qjjdewkyp2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Hindi",
       "group": "national_hindi"
     },
     {
-      "title": "\u0935\u0948\u092d\u0935 \u0938\u0942\u0930\u094d\u092f\u0935\u0902\u0936\u0940 \u0914\u0930 \u0908\u0936\u093e\u0928 \u0915\u093f\u0936\u0928: 15 \u0938\u093e\u0932 \u0915\u0940 \u0906\u0901\u0927\u0940 \u0914\u0930 \u0926\u094b \u0938\u093e\u0932 \u0915\u093e \u092c\u0928\u0935\u093e\u0938",
-      "link": "https://www.bbc.com/hindi/articles/cmwyypjj9j90o?at_medium=RSS&at_campaign=rss",
+      "title": "\u092e\u093e\u0932\u0926\u0940\u0935 \u0915\u0947 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u092a\u0924\u093f \u092e\u094b\u0939\u092e\u094d\u092e\u0926 \u092e\u0941\u0907\u091c\u093c\u094d\u091c\u093c\u0942 \u0915\u0947 \u0915\u093c\u0930\u0940\u092c\u0940 \u0938\u0939\u092f\u094b\u0917\u0940 \u0915\u094b \u091a\u0947\u0928\u094d\u0928\u0908 \u090f\u092f\u0930\u092a\u094b\u0930\u094d\u091f \u0938\u0947 \u0932\u094c\u091f\u093e\u092f\u093e \u0917\u092f\u093e, \u0935\u093f\u0926\u0947\u0936 \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f \u0928\u0947 \u0915\u094d\u092f\u093e \u0915\u0939\u093e?",
+      "link": "https://www.bbc.com/hindi/articles/c6y99d2pd0nzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Hindi",
       "group": "national_hindi"
     },
     {
-      "title": "\u0909\u0921\u093c\u093e\u0928\u094b\u0902 \u092a\u0930 \u092e\u094c\u0938\u092e \u0915\u0940 \u092e\u093e\u0930: \u0907\u0902\u0921\u093f\u0917\u094b \u0915\u0940 \u0927\u0930\u094d\u092e\u0936\u093e\u0932\u093e \u0914\u0930 \u0932\u0947\u0939 \u091c\u093e\u0928\u0947 \u0935\u093e\u0932\u0940 \u092b\u094d\u0932\u093e\u0907\u091f \u092a\u0930 \u0905\u0938\u0930, \u092f\u093e\u0924\u094d\u0930\u093f\u092f\u094b\u0902 \u0915\u094b \u0915\u0902\u092a\u0928\u0940 \u0928\u0947 \u0915\u094d\u092f\u093e \u0938\u0932\u093e\u0939 \u0926\u0940?",
-      "link": "https://www.amarujala.com/india-news/weather-snowfall-hits-flight-ops-indigo-air-india-and-other-flights-affected-airline-moca-passenger-advisory-2026-12-29",
+      "title": "\u0938\u094d\u092a\u0940\u0915\u0930 \u092c\u093f\u0930\u0932\u093e \u0928\u093e\u0930\u093e\u091c: \u092e\u0902\u0924\u094d\u0930\u093f\u092f\u094b\u0902 \u0915\u094b \u091b\u094b\u091f\u0947 \u091c\u0935\u093e\u092c \u0915\u0940 \u0928\u0938\u0940\u0939\u0924, \u0932\u093f\u0916\u093e \u0926\u094b\u0939\u0930\u093e\u0928\u0947 \u0915\u0940 \u0905\u0928\u0941\u092e\u0924\u093f \u0928\u0939\u0940\u0902; \u0938\u093e\u0902\u0938\u0926\u094b\u0902 \u0915\u094b \u092e\u0930\u094d\u092f\u093e\u0926\u093e \u0915\u093e \u092a\u093e\u0920 \u092d\u0940",
+      "link": "https://www.amarujala.com/india-news/lok-sabha-speaker-om-birla-warns-mps-against-disruptions-during-obituary-references-2026-12-30",
       "source": "Amar Ujala",
       "group": "national_hindi"
     },
     {
-      "title": "\u0938\u0902\u0938\u0926 \u0936\u0940\u0924 \u0938\u0924\u094d\u0930 LIVE: \u0932\u094b\u0915\u0938\u092d\u093e \u092e\u0947\u0902 \u092a\u094d\u0930\u0936\u094d\u0928\u0915\u093e\u0932 \u0915\u0940 \u0936\u0941\u0930\u0941\u0906\u0924, \u0906\u091c \u0930\u093e\u091c\u094d\u092f\u0938\u092d\u093e \u092e\u0947\u0902 \u0906\u0926\u093f\u0935\u093e\u0938\u093f\u092f\u094b\u0902 \u0915\u0947 \u092e\u093e\u092e\u0932\u0947 \u092a\u0930 \u0939\u094b\u0917\u0940 \u091a\u0930\u094d\u091a\u093e",
-      "link": "https://www.amarujala.com/live/india-news/parliament-winter-session-live-lok-sabha-question-hour-tribal-communities-issues-in-rajya-sabha-hindi-updates-2026-12-29",
+      "title": "\u091c\u092e\u094d\u092e\u0942-\u0915\u0936\u094d\u092e\u0940\u0930: \u0930\u093e\u092e\u092c\u0928 \u0938\u0947 \u0926\u093f\u0916\u093e \u092c\u0930\u094d\u092b \u0938\u0947 \u0922\u0915\u0940 \u092a\u0939\u093e\u0921\u093c\u093f\u092f\u094b\u0902 \u0915\u093e \u0936\u093e\u0928\u0926\u093e\u0930 \u0928\u091c\u093e\u0930\u093e, \u0938\u092b\u0947\u0926 \u091a\u093e\u0926\u0930 \u092e\u0947\u0902 \u0932\u093f\u092a\u091f\u093e \u0926\u093f\u0916\u093e \u092a\u0940\u0930 \u092a\u0902\u091c\u093e\u0932",
+      "link": "https://www.amarujala.com/jammu/pir-panjal-range-turns-white-following-snowfall-in-jammu-and-kashmir-2026-12-30",
       "source": "Amar Ujala",
       "group": "national_hindi"
     },
     {
-      "title": "\u0938\u093f\u092f\u093e\u0938\u0924: \u092a\u094d\u0930\u093f\u092f\u0902\u0915\u093e \u0915\u094b \u0930\u093e\u0939\u0941\u0932 \u0917\u093e\u0902\u0927\u0940 \u0915\u0940 \u0915\u094c\u0928 \u0938\u0940 \u092c\u093e\u0924 \u0905\u091a\u094d\u091b\u0940 \u0928\u0939\u0940\u0902 \u0932\u0917\u0924\u0940, \u092d\u093e\u091c\u092a\u093e \u092a\u0930 \u091d\u0942\u0920 \u092c\u094b\u0932\u0928\u0947 \u0915\u093e \u0906\u0930\u094b\u092a \u0932\u0917\u093e\u0915\u0930 \u0915\u094d\u092f\u093e \u092c\u094b\u0932\u0940\u0902?",
-      "link": "https://www.amarujala.com/india-news/congress-politics-priyanka-says-does-not-like-rahul-gandhi-words-at-times-accused-bjp-of-lying-news-2026-12-29",
+      "title": "\u092a\u0940\u090f\u092e \u0928\u0947 \u0924\u092f \u0915\u093f\u090f 2027 \u0915\u0947 \u0932\u0915\u094d\u0937\u094d\u092f: 2026 \u0915\u0940 \u0909\u092a\u0932\u092c\u094d\u0927\u093f\u092f\u094b\u0902 \u092e\u0947\u0902 \u0917\u0930\u0940\u092c\u0940 \u0938\u0947 \u0928\u0915\u094d\u0938\u0932\u0935\u093e\u0926 \u092e\u0941\u0915\u094d\u0924\u093f \u0924\u0915, \u092d\u093e\u0930\u0924 \u0915\u0940 \u0938\u092b\u0932\u0924\u093e \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0916\u093e\u0938?",
+      "link": "https://www.amarujala.com/india-news/pm-modi-s-2026-report-card-india-s-achievements-in-economy-poverty-security-trade-and-infrastructure-2026-12-30",
       "source": "Amar Ujala",
       "group": "national_hindi"
     },
     {
-      "title": "\u092f\u0942\u092a\u0940: \u0915\u0902\u091f\u0947\u0902\u091f \u0915\u094d\u0930\u093f\u090f\u091f\u0930 \u0936\u093e\u0926\u093e\u092c \u091c\u0915\u093e\u0924\u0940 \u0928\u0947 \u0915\u093f\u092f\u093e \u0926\u0942\u0938\u0930\u093e \u0928\u093f\u0915\u093e\u0939, \u0915\u094c\u0928 \u0939\u0948 \u0909\u0928\u0915\u0940 \u0930\u0940\u0932\u092c\u093e\u091c \u092c\u0947\u0917\u092e? \u0926\u094b\u0928\u094b\u0902 \u092a\u0939\u0932\u0947 \u0938\u0947 \u0939\u0948\u0902 \u0936\u093e\u0926\u0940\u0936\u0941\u0926\u093e",
-      "link": "https://www.amarujala.com/photo-gallery/uttar-pradesh/meerut/shadab-jakati-second-marriage-who-is-his-reel-creator-wife-iram-both-were-already-married-2026-12-29",
+      "title": "\u092a\u094d\u0930\u0923\u0935 \u0935\u0947\u0902\u0915\u091f\u0947\u0936 \u0915\u0940 \u091c\u0940\u0924 \u0938\u0947 \u0935\u093f\u0936\u094d\u0935 \u0928\u0902\u092c\u0930-1 \u0915\u094b \u091c\u0932\u0928?: \u092e\u0948\u0917\u094d\u0928\u0938 \u0915\u093e\u0930\u094d\u0932\u0938\u0928 \u0928\u0947 \u0909\u0920\u093e\u090f \u0938\u0935\u093e\u0932, '\u0930\u0948\u0902\u0921\u092e' \u0936\u092c\u094d\u0926 \u0938\u0947 \u0915\u094d\u092f\u094b\u0902 \u092c\u0922\u093c\u093e \u0935\u093f\u0935\u093e\u0926?",
+      "link": "https://www.amarujala.com/sports/magnus-carlsen-questions-world-rapid-format-after-pranav-venkatesh-s-title-win-susan-polgar-defends-indian-2026-12-30",
       "source": "Amar Ujala",
       "group": "national_hindi"
     },
     {
-      "title": "After U.S. Strikes Cuba, Trump Warns \u2018We\u2019re Not Finished\u2019",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+      "title": "Cuba\u2019s Military Suffers From Fuel Shortages and Old Equipment",
+      "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
       "source": "New York Times",
       "group": "us"
     },
     {
-      "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump\u2019s Hemispheric Vision",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+      "title": "U.S. Cites Cuba\u2019s Ties to Russia and China, but Trump Befriends Their Leaders",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
       "source": "New York Times",
       "group": "us"
     },
     {
-      "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant",
+      "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
       "source": "New York Times",
       "group": "us"
     },
     {
-      "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
       "source": "New York Times",
+      "group": "us"
+    },
+    {
+      "title": "The 10 wildest TSA finds of 2026",
+      "link": "https://www.washingtonpost.com/travel/2026/12/29/10-wildest-tsa-finds-2026/",
+      "source": "Washington Post",
       "group": "us"
     },
     {
@@ -176,20 +182,14 @@
       "group": "us"
     },
     {
-      "title": "In Miami, support for U.S. military action in Cuba spans generations",
-      "link": "https://www.washingtonpost.com/nation/2026/12/28/miami-support-us-military-action-cuba-spans-generations/",
+      "title": "Woman fatally shot by Oregon police was unarmed, investigators say",
+      "link": "https://www.washingtonpost.com/nation/2026/12/29/woman-fatally-shot-by-oregon-police-was-unarmed-investigators-say/",
       "source": "Washington Post",
       "group": "us"
     },
     {
-      "title": "Shooting at a Sikh temple in California leaves 1 victim dead, 5 injured",
-      "link": "https://www.washingtonpost.com/nation/2026/12/28/shooting-sikh-temple-california-leaves-six-people-hospitalized/",
-      "source": "Washington Post",
-      "group": "us"
-    },
-    {
-      "title": "Episcopal Church sells its New York headquarters as membership declines",
-      "link": "https://www.washingtonpost.com/nation/2026/12/28/episcopal-church-sells-its-new-york-headquarters-membership-declines/",
+      "title": "Wyoming declares state of emergency, deploys National Guard over cyberattacks",
+      "link": "https://www.washingtonpost.com/nation/2026/12/29/wyoming-declares-emergency-deploys-national-guard-over-cyber-attacks/",
       "source": "Washington Post",
       "group": "us"
     },
@@ -218,26 +218,26 @@
       "group": "eu"
     },
     {
-      "title": "India news: Seven Naga men shot dead in Manipur",
-      "link": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf",
+      "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+      "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
       "source": "Deutsche Welle",
       "group": "eu"
     },
     {
-      "title": "Germany news: Several still missing after Leverkusen building collapse",
-      "link": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-all-1573-rdf",
+      "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+      "link": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
       "source": "Deutsche Welle",
       "group": "eu"
     },
     {
-      "title": "US: Powerful storm kills several people on East Coast",
-      "link": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
+      "title": "Nigeria: ADC appeals ruling against presidential candidate",
+      "link": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
       "source": "Deutsche Welle",
       "group": "eu"
     },
     {
-      "title": "Putin 'apologizes' to Finland for Russian missile incursion",
-      "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+      "title": "By attacking Cuba, what is Trump trying to achieve?",
+      "link": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
       "source": "Deutsche Welle",
       "group": "eu"
     }
